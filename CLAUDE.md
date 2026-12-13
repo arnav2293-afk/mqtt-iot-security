@@ -6,9 +6,11 @@
 - **Who it's for:** portfolio and coursework, with no client. A guide PDF, `MQTT_IoT_Security_Project_Guide.pdf`, is in the folder.
 - **Status:** all 5 phases are done and documented with evidence screenshots (Nov 2026).
 
-## IMPORTANT: three copies of this project
-- `~/Desktop/mqtt-iot-security`: the main working copy. It has uncommitted "STEP n" teaching comments in `src/*.py` and `scripts/gen_certs.py`, untracked `.vscode/` and `python/`, plus local `.env`, certs and data. **Its git history has diverged from GitHub.** GitHub holds a rewritten, clean history (commit `22e380b`). Do NOT push from this folder without reconciling first.
-- `~/Desktop/mqtt-clean`: a clean clone matching GitHub's current history. It contains only the tracked files.
+## Copies of this project
+- `~/Desktop/mqtt-iot-security`: the main working copy, in sync with GitHub (history fixed on 2026-12-14).
+  - It has uncommitted "STEP n" teaching comments in `src/*.py` and `scripts/gen_certs.py`, untracked `.vscode/` and `python/`, plus local `.env`, certs and data, which are gitignored.
+  - The old pre-rewrite history is kept only on the local branch `backup/old-history-2026-12-14`. Never push that branch.
+- `~/Desktop/mqtt-clean`: a clean clone of GitHub, containing only the tracked files.
 - `~/Documents/mqtt-iot-security`: empty `mosquitto/config` and `mosquitto/certs` folders. Ignore it.
 
 ## Tech stack
@@ -64,4 +66,4 @@ docker compose down
 - Broker logs are lost when the container is recreated, and there is no alerting.
 - No 72-hour breach plan, no privacy notice, no process for access or erasure requests.
 - The retention purge has only been run by hand.
-- `git status` was slow or hung in the Desktop repos, possibly because of Desktop sync.
+- Git can be slow in the Desktop repos. `GIT_OPTIONAL_LOCKS=0` helps.
