@@ -8,7 +8,7 @@
 
 ## Copies of this project
 - `~/Desktop/mqtt-iot-security`: the main working copy, in sync with GitHub (history fixed on 2026-12-14).
-  - It has uncommitted "STEP n" teaching comments in `src/*.py` and `scripts/gen_certs.py`, untracked `.vscode/` and `python/`, plus local `.env`, certs and data, which are gitignored.
+  - The scripts carry "STEP n" teaching comments. It also has untracked `.vscode/` and `python/`, plus local `.env`, certs and data, which are gitignored.
   - The old pre-rewrite history is kept only on the local branch `backup/old-history-2026-12-14`. Never push that branch.
 - `~/Desktop/mqtt-clean`: a clean clone of GitHub, containing only the tracked files.
 - `~/Documents/mqtt-iot-security`: empty `mosquitto/config` and `mosquitto/certs` folders. Ignore it.
